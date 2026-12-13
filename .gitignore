@@ -1,0 +1,10 @@
+# Compiled Java bytecode
+bin/
+*.class
+
+# Build temporary files
+sources.txt
+
+# OS & editor junk
+.DS_Store
+Thumbs.db

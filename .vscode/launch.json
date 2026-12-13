@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "PROJECT_a5b64660"
+        },
+        {
+            "type": "java",
+            "name": "Run DineEase – Restaurant Management System",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "PROJECT",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j-8.3.0.jar"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Run Automated Tests (TestSuite)",
+            "request": "launch",
+            "mainClass": "TestSuite",
+            "projectName": "PROJECT",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j-8.3.0.jar"
+            ],
+            "vmArgs": "-ea"
+        }
+    ]
+}
